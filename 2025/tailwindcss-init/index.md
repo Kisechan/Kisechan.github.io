@@ -2,7 +2,7 @@
 title: 初始化 TailwindCSS 遇到的一些问题
 url: https://blog.kscn.uk/2025/tailwindcss-init/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 ## 问题

@@ -2,7 +2,7 @@
 title: Notas de repaso en español
 url: https://blog.kscn.uk/2026/Notas-de-repaso-en-espanol/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 ## 名次的性、数

@@ -2,7 +2,7 @@
 title: “正确”的理想的，我的生活
 url: https://blog.kscn.uk/2026/dreaming-live/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 只是很想讲讲近况。

@@ -2,7 +2,7 @@
 title: Windows上简单的Socket通信：echo程序
 url: https://blog.kscn.uk/2024/socket/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 ### 关于Socket

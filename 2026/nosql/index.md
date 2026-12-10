@@ -2,7 +2,7 @@
 title: NoSQL 的学习使用和环境配置
 url: https://blog.kscn.uk/2026/nosql/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 **数据库系列笔记**

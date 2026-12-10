@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
   <url>
-    <loc>https://blog.kscn.uk/about/index.html</loc>
+    <loc>https://blog.kscn.uk/</loc>
     
     <lastmod>2026-11-23T02:53:00.628Z</lastmod>
     
-    <date>1795402380628</date>
-    <title>关于 - Κομήτης</title>
+  </url>
+  
+  <url>
+    <loc>https://blog.kscn.uk/about/</loc>
     
-    <desc></desc>
+    <lastmod>2026-11-23T02:53:00.628Z</lastmod>
+    
   </url>
   
   <url>
@@ -17,10 +19,6 @@
     
     <lastmod>2026-11-23T02:45:23.000Z</lastmod>
     
-    <date>1795401923000</date>
-    <title>Κομήτης 的历史和思维，若能成为彗星 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -28,10 +26,6 @@
     
     <lastmod>2026-11-22T07:29:23.000Z</lastmod>
     
-    <date>1795332563000</date>
-    <title>Cloudflare 文档学习：DNS - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -39,10 +33,6 @@
     
     <lastmod>2026-11-21T15:05:28.215Z</lastmod>
     
-    <date>1795273528215</date>
-    <title> - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -50,10 +40,6 @@
     
     <lastmod>2026-11-20T08:33:16.000Z</lastmod>
     
-    <date>1795163596000</date>
-    <title>星空和 Voyage 1977 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -61,10 +47,6 @@
     
     <lastmod>2026-11-14T09:15:13.000Z</lastmod>
     
-    <date>1794647713000</date>
-    <title>强化学习概述：复习一些经典算法 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -72,10 +54,6 @@
     
     <lastmod>2026-11-13T15:26:27.000Z</lastmod>
     
-    <date>1794583587000</date>
-    <title>“正确”的理想的，我的生活 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -83,10 +61,6 @@
     
     <lastmod>2026-10-23T09:45:40.000Z</lastmod>
     
-    <date>1792748740000</date>
-    <title>Agent 时代一些有意思的 Web 小惯例 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -94,10 +68,6 @@
     
     <lastmod>2026-10-08T20:28:49.000Z</lastmod>
     
-    <date>1791491329000</date>
-    <title>写给新的日子中，失败的我 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -105,10 +75,6 @@
     
     <lastmod>2026-10-01T23:04:43.000Z</lastmod>
     
-    <date>1790895883000</date>
-    <title>用 Wine 在 Mac 上玩一些老 galgame 的方法 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -116,10 +82,6 @@
     
     <lastmod>2026-09-15T10:15:55.000Z</lastmod>
     
-    <date>1789467355000</date>
-    <title>算法题复健和推免机试记录 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -127,10 +89,6 @@
     
     <lastmod>2026-09-12T15:34:57.000Z</lastmod>
     
-    <date>1789227297000</date>
-    <title>我的简易 Zed 配置和使用体验 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -138,10 +96,6 @@
     
     <lastmod>2026-08-25T23:42:21.000Z</lastmod>
     
-    <date>1787701341000</date>
-    <title>eSIM 折腾记录 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -149,10 +103,6 @@
     
     <lastmod>2026-08-20T21:05:45.000Z</lastmod>
     
-    <date>1787259945000</date>
-    <title>我面对抑郁状态的一些可能的理想解法 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -160,10 +110,6 @@
     
     <lastmod>2026-08-15T15:30:01.000Z</lastmod>
     
-    <date>1786807801000</date>
-    <title>在无锡和杭州的愉快日子 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -171,10 +117,6 @@
     
     <lastmod>2026-08-03T14:12:28.000Z</lastmod>
     
-    <date>1785766348000</date>
-    <title>使用 RVC 制作 AI 翻唱 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -182,10 +124,6 @@
     
     <lastmod>2026-07-22T02:03:44.000Z</lastmod>
     
-    <date>1784685824000</date>
-    <title>在服务器上比较优雅地使用 Agent - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -193,10 +131,6 @@
     
     <lastmod>2026-06-28T14:21:50.000Z</lastmod>
     
-    <date>1782656510000</date>
-    <title>GMR 和 OmniRetarget - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -204,10 +138,6 @@
     
     <lastmod>2026-06-23T06:58:30.000Z</lastmod>
     
-    <date>1782197910000</date>
-    <title>编译原理题型总结笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -215,10 +145,6 @@
     
     <lastmod>2026-06-19T13:47:24.000Z</lastmod>
     
-    <date>1781876844000</date>
-    <title>我消沉的两个月里 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -226,10 +152,6 @@
     
     <lastmod>2026-06-17T12:41:50.000Z</lastmod>
     
-    <date>1781700110000</date>
-    <title>编译原理课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -237,10 +159,6 @@
     
     <lastmod>2026-06-16T18:13:26.000Z</lastmod>
     
-    <date>1781633606000</date>
-    <title>一些精神药物的服用体验 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -248,10 +166,6 @@
     
     <lastmod>2026-06-08T14:05:10.000Z</lastmod>
     
-    <date>1780927510000</date>
-    <title>想要成为鱼的猫 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -259,10 +173,6 @@
     
     <lastmod>2026-05-23T03:03:23.000Z</lastmod>
     
-    <date>1779505403000</date>
-    <title>香港游记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -270,10 +180,6 @@
     
     <lastmod>2026-04-22T08:29:42.000Z</lastmod>
     
-    <date>1776846582000</date>
-    <title>Notas de repaso en español - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -281,10 +187,6 @@
     
     <lastmod>2026-04-10T14:08:23.000Z</lastmod>
     
-    <date>1775830103000</date>
-    <title>在各种情况导致 QQBot 崩了以后进行重新启动的快捷方式 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -292,10 +194,6 @@
     
     <lastmod>2026-03-29T04:03:11.000Z</lastmod>
     
-    <date>1774756991000</date>
-    <title>Apuntes de español, semana 3 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -303,10 +201,6 @@
     
     <lastmod>2026-03-26T07:55:45.000Z</lastmod>
     
-    <date>1774511745000</date>
-    <title>机器人学入门笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -314,10 +208,6 @@
     
     <lastmod>2026-03-19T13:02:37.000Z</lastmod>
     
-    <date>1773925357000</date>
-    <title>Apuntes de español, semana 2 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -325,10 +215,6 @@
     
     <lastmod>2026-03-16T07:22:25.000Z</lastmod>
     
-    <date>1773645745000</date>
-    <title>Apuntes de español, semana 1 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -336,10 +222,6 @@
     
     <lastmod>2026-03-13T21:49:17.000Z</lastmod>
     
-    <date>1773438557000</date>
-    <title>我的长春感觉 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -347,10 +229,6 @@
     
     <lastmod>2026-02-12T13:32:52.000Z</lastmod>
     
-    <date>1770903172000</date>
-    <title>给你的歌词加上 Emoji！ - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -358,10 +236,6 @@
     
     <lastmod>2026-02-11T14:58:29.000Z</lastmod>
     
-    <date>1770821909000</date>
-    <title>NoSQL 的学习使用和环境配置 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -369,10 +243,6 @@
     
     <lastmod>2025-12-31T00:22:45.000Z</lastmod>
     
-    <date>1767140565000</date>
-    <title>Git 团队合作的简单使用教程 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -380,10 +250,6 @@
     
     <lastmod>2025-12-21T13:30:20.000Z</lastmod>
     
-    <date>1766323820000</date>
-    <title>计算机网络总结归纳 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -391,10 +257,6 @@
     
     <lastmod>2025-12-11T14:15:15.000Z</lastmod>
     
-    <date>1765462515000</date>
-    <title>软件工程课程部分内容归纳 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -402,10 +264,6 @@
     
     <lastmod>2025-12-06T06:15:08.000Z</lastmod>
     
-    <date>1765001708000</date>
-    <title>在 Cloudflare Workers 部署 skill-icons - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -413,10 +271,6 @@
     
     <lastmod>2025-11-26T09:49:01.000Z</lastmod>
     
-    <date>1764150541000</date>
-    <title>设计一个数据库引擎 (3) SQL 处理 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -424,10 +278,6 @@
     
     <lastmod>2025-11-16T07:59:29.000Z</lastmod>
     
-    <date>1763279969000</date>
-    <title>机器学习 课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -435,10 +285,6 @@
     
     <lastmod>2025-11-15T06:12:35.000Z</lastmod>
     
-    <date>1763187155000</date>
-    <title>软件设计模式 课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -446,10 +292,6 @@
     
     <lastmod>2025-11-12T07:58:04.000Z</lastmod>
     
-    <date>1762934284000</date>
-    <title>设计一个数据库引擎 (2) 索引 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -457,10 +299,6 @@
     
     <lastmod>2025-10-28T10:49:59.000Z</lastmod>
     
-    <date>1761648599000</date>
-    <title>设计一个数据库引擎 (1) 内存、外存和记录管理 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -468,10 +306,6 @@
     
     <lastmod>2025-10-21T14:31:30.000Z</lastmod>
     
-    <date>1761057090000</date>
-    <title>体验 Rust 的特性 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -479,10 +313,6 @@
     
     <lastmod>2025-10-10T12:33:39.000Z</lastmod>
     
-    <date>1760099619000</date>
-    <title>为博客增添 PWA 支持 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -490,10 +320,6 @@
     
     <lastmod>2025-09-27T08:31:27.000Z</lastmod>
     
-    <date>1758961887000</date>
-    <title>计算机网络课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -501,10 +327,6 @@
     
     <lastmod>2025-09-11T08:49:50.000Z</lastmod>
     
-    <date>1757580590000</date>
-    <title>制作一只非常可爱的说的道理桌宠 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -512,10 +334,6 @@
     
     <lastmod>2025-08-19T07:47:52.000Z</lastmod>
     
-    <date>1755589672000</date>
-    <title>GitHub Profile 自动化更新最新博客文章 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -523,10 +341,6 @@
     
     <lastmod>2025-07-29T12:24:21.000Z</lastmod>
     
-    <date>1753791861000</date>
-    <title>用 Typst 排版一份概率论笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -534,10 +348,6 @@
     
     <lastmod>2025-07-08T14:37:48.000Z</lastmod>
     
-    <date>1751985468000</date>
-    <title>网页浏览计数服务 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -545,10 +355,6 @@
     
     <lastmod>2025-06-30T11:38:55.000Z</lastmod>
     
-    <date>1751283535000</date>
-    <title>自部署 Gitea - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -556,10 +362,6 @@
     
     <lastmod>2025-06-24T12:52:38.000Z</lastmod>
     
-    <date>1750769558000</date>
-    <title>Java 程序设计 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -567,10 +369,6 @@
     
     <lastmod>2025-06-15T07:59:35.000Z</lastmod>
     
-    <date>1749974375000</date>
-    <title>概率论与数理统计 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -578,21 +376,13 @@
     
     <lastmod>2025-06-13T05:16:37.000Z</lastmod>
     
-    <date>1749791797000</date>
-    <title>操作系统复习 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
-    <loc>https://blog.kscn.uk/map/index.html</loc>
+    <loc>https://blog.kscn.uk/map/</loc>
     
     <lastmod>2025-06-09T14:10:14.000Z</lastmod>
     
-    <date>1749478214000</date>
-    <title>Map Widget Code - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -600,10 +390,6 @@
     
     <lastmod>2025-06-09T11:27:29.000Z</lastmod>
     
-    <date>1749468449000</date>
-    <title>数据库原理 课程笔记 (4) 杂项和题目整理 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -611,10 +397,6 @@
     
     <lastmod>2025-05-24T12:17:59.000Z</lastmod>
     
-    <date>1748089079000</date>
-    <title>NEOVIM 体验 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -622,10 +404,6 @@
     
     <lastmod>2025-05-20T05:18:42.000Z</lastmod>
     
-    <date>1747718322000</date>
-    <title>数据库原理 课程笔记 (3) 存储、索引、事务和并发 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -633,10 +411,6 @@
     
     <lastmod>2025-05-07T14:12:46.000Z</lastmod>
     
-    <date>1746627166000</date>
-    <title>Windows 下 Rust 环境配置踩坑 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -644,10 +418,6 @@
     
     <lastmod>2025-04-28T09:43:19.000Z</lastmod>
     
-    <date>1745833399000</date>
-    <title>Typst 初体验 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -655,10 +425,6 @@
     
     <lastmod>2025-04-23T12:43:07.000Z</lastmod>
     
-    <date>1745412187000</date>
-    <title>数据库原理 课程笔记 (2) E-R 模型和关系模式 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -666,10 +432,6 @@
     
     <lastmod>2025-04-12T11:46:16.000Z</lastmod>
     
-    <date>1744458376000</date>
-    <title>网站替换新的图标 CSS - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -677,10 +439,6 @@
     
     <lastmod>2025-03-19T01:11:47.000Z</lastmod>
     
-    <date>1742346707000</date>
-    <title>数据库原理 课程笔记 (1) 数据库、关系代数和 SQL - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -688,10 +446,6 @@
     
     <lastmod>2025-03-17T07:40:14.000Z</lastmod>
     
-    <date>1742197214000</date>
-    <title>算法设计与分析 课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -699,10 +453,6 @@
     
     <lastmod>2025-03-15T05:39:57.000Z</lastmod>
     
-    <date>1742017197000</date>
-    <title>难绷语言之 Whitespace - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -710,10 +460,6 @@
     
     <lastmod>2025-03-14T10:17:26.000Z</lastmod>
     
-    <date>1741947446000</date>
-    <title>算法笔记7：k-叉 Huffman 树 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -721,10 +467,6 @@
     
     <lastmod>2025-03-13T02:56:12.000Z</lastmod>
     
-    <date>1741834572000</date>
-    <title>算法笔记6：莫名其妙WA该去哪里Debug - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -732,10 +474,6 @@
     
     <lastmod>2025-03-11T02:39:50.000Z</lastmod>
     
-    <date>1741660790000</date>
-    <title>算法笔记5：树，最短路和生成树 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -743,10 +481,6 @@
     
     <lastmod>2025-03-06T13:23:07.000Z</lastmod>
     
-    <date>1741267387000</date>
-    <title>算法笔记4：数学专题 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -754,10 +488,6 @@
     
     <lastmod>2025-03-06T06:25:34.000Z</lastmod>
     
-    <date>1741242334000</date>
-    <title>算法笔记3：折半搜索 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -765,10 +495,6 @@
     
     <lastmod>2025-03-05T11:23:54.000Z</lastmod>
     
-    <date>1741173834000</date>
-    <title>用 Vue、 Element Plus 和 Yaml 实现的友链页面 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -776,10 +502,6 @@
     
     <lastmod>2025-03-04T14:35:13.000Z</lastmod>
     
-    <date>1741098913000</date>
-    <title>初始化 TailwindCSS 遇到的一些问题 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -787,10 +509,6 @@
     
     <lastmod>2025-03-03T08:27:05.000Z</lastmod>
     
-    <date>1740990425000</date>
-    <title>算法笔记2：状压 dp - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -798,10 +516,6 @@
     
     <lastmod>2025-03-02T12:08:08.000Z</lastmod>
     
-    <date>1740917288000</date>
-    <title>Cloudflare+Github图床 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -809,10 +523,6 @@
     
     <lastmod>2025-03-01T05:52:30.000Z</lastmod>
     
-    <date>1740808350000</date>
-    <title>网站域名变更所做的工作 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -820,10 +530,6 @@
     
     <lastmod>2025-02-28T05:22:56.000Z</lastmod>
     
-    <date>1740720176000</date>
-    <title>算法笔记1：单调队列优化 dp - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -831,10 +537,6 @@
     
     <lastmod>2025-02-27T10:14:55.000Z</lastmod>
     
-    <date>1740651295000</date>
-    <title>用AstrBot框架搭建一个qq机器人 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -842,21 +544,13 @@
     
     <lastmod>2025-02-27T04:35:33.000Z</lastmod>
     
-    <date>1740630933000</date>
-    <title>把 Docker 安装到别的磁盘 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
-    <loc>https://blog.kscn.uk/homo/index.html</loc>
+    <loc>https://blog.kscn.uk/homo/</loc>
     
     <lastmod>2025-02-25T03:14:53.000Z</lastmod>
     
-    <date>1740453293000</date>
-    <title>数字恶臭化工具 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -864,10 +558,6 @@
     
     <lastmod>2025-02-21T13:22:45.000Z</lastmod>
     
-    <date>1740144165000</date>
-    <title>给 Typora 主题 Purple 加上背景图片 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -875,10 +565,6 @@
     
     <lastmod>2025-02-18T10:48:09.000Z</lastmod>
     
-    <date>1739875689000</date>
-    <title>让Hexo博客支持Emoji表情 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -886,10 +572,6 @@
     
     <lastmod>2025-02-17T12:29:27.000Z</lastmod>
     
-    <date>1739795367000</date>
-    <title>给Hexo博客文章加密—— hexo-blog-encrypt - Κομήτης</title>
-    
-    <desc>这是一个加密文件,需要输入密码才能查看</desc>
   </url>
   
   <url>
@@ -897,10 +579,6 @@
     
     <lastmod>2025-02-15T00:12:20.000Z</lastmod>
     
-    <date>1739578340000</date>
-    <title>给Fluid主题引入外部图标CSS - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -908,10 +586,6 @@
     
     <lastmod>2025-02-13T11:05:11.000Z</lastmod>
     
-    <date>1739444711000</date>
-    <title>Web编程学习笔记3：JS入门 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -919,10 +593,6 @@
     
     <lastmod>2025-02-12T07:40:41.000Z</lastmod>
     
-    <date>1739346041000</date>
-    <title>Web编程学习笔记2：CSS基础样式 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -930,21 +600,13 @@
     
     <lastmod>2025-02-12T00:58:34.000Z</lastmod>
     
-    <date>1739283424000</date>
-    <title>Web编程学习笔记1：HTML基础语法 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
-    <loc>https://blog.kscn.uk/playlist/index.html</loc>
+    <loc>https://blog.kscn.uk/playlist/</loc>
     
     <lastmod>2025-02-09T12:31:22.000Z</lastmod>
     
-    <date>1739104282000</date>
-    <title>歌单 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -952,10 +614,6 @@
     
     <lastmod>2025-02-08T09:40:14.000Z</lastmod>
     
-    <date>1739007614000</date>
-    <title>利用hexo-pdf在博客中插入pdf - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -963,10 +621,6 @@
     
     <lastmod>2025-01-11T06:49:02.000Z</lastmod>
     
-    <date>1736578095000</date>
-    <title>面向对象程序设计课设心得 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -974,10 +628,6 @@
     
     <lastmod>2024-12-18T04:52:41.000Z</lastmod>
     
-    <date>1734497561000</date>
-    <title>利用vcpkg在VS中配置第三方库环境 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -985,10 +635,6 @@
     
     <lastmod>2024-12-06T04:12:12.000Z</lastmod>
     
-    <date>1733298119000</date>
-    <title>海明码 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -996,10 +642,6 @@
     
     <lastmod>2024-11-25T10:00:02.000Z</lastmod>
     
-    <date>1732254551000</date>
-    <title>Linux课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1007,10 +649,6 @@
     
     <lastmod>2024-08-24T11:39:02.000Z</lastmod>
     
-    <date>1724065200000</date>
-    <title>二手房房价数据的爬取、清洗、可视化、预测 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1018,10 +656,6 @@
     
     <lastmod>2024-06-28T03:30:12.000Z</lastmod>
     
-    <date>1717192800000</date>
-    <title>面向对象程序设计课程笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1029,10 +663,6 @@
     
     <lastmod>2024-05-27T13:11:03.000Z</lastmod>
     
-    <date>1716646824000</date>
-    <title>多态实验 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1040,10 +670,6 @@
     
     <lastmod>2024-05-21T03:24:29.000Z</lastmod>
     
-    <date>1716108741000</date>
-    <title>Windows上简单的Socket通信：echo程序 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1051,10 +677,6 @@
     
     <lastmod>2024-04-30T13:03:55.000Z</lastmod>
     
-    <date>1714482235000</date>
-    <title>可视化Dijkstra算法模拟地图导航 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1062,10 +684,6 @@
     
     <lastmod>2024-01-02T04:34:41.000Z</lastmod>
     
-    <date>1733751911000</date>
-    <title>数据结构课程板子合集 with 笔记 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
   <url>
@@ -1073,10 +691,6 @@
     
     <lastmod>2022-08-25T06:00:00.000Z</lastmod>
     
-    <date>1661407200000</date>
-    <title>《现代物理有机化学》笔记：有机电子材料 - Κομήτης</title>
-    
-    <desc></desc>
   </url>
   
 </urlset>

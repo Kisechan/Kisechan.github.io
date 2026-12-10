@@ -2,7 +2,7 @@
 title: Java 程序设计
 url: https://blog.kscn.uk/2025/notes-java/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 > 速通的倒数第二门，唉这学期怎么都在速通，活得太没意思了。

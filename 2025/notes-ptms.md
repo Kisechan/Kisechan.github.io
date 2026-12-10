@@ -2,7 +2,7 @@
 title: 概率论与数理统计
 url: https://blog.kscn.uk/2025/notes-ptms/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 ## 概率论

@@ -26,3 +26,9 @@
 
 /api/v1/*
   Access-Control-Allow-Origin: *
+
+/*.md
+  X-Robots-Tag: noindex
+
+/llms.txt
+  X-Robots-Tag: noindex

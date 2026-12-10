@@ -2,7 +2,7 @@
 title: 海明码
 url: https://blog.kscn.uk/2024/hanming-code/
 type: post
-time: '2026-11-25T11:54:39.590Z'
+time: '2026-12-10T13:19:25.442Z'
 ---
 
 ## 组成
